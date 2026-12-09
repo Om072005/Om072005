@@ -17,7 +17,7 @@
 
 ###
 
-<h4 align="left">Building applied AI systems focused on computer vision and backend infrastructure.</h4>
+<h4 align="left">Building around AI & ML.</h4>
 
 ###
 
