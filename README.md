@@ -1,114 +1,28 @@
-<h1 align="left">Hey ! , I'm Om Manish Vibhute</h1>
-
-###
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/om-manish-vibhute-616ab428b">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="48" />
-  </a>
-  <a href="https://mail.google.com/mail/u/0/?to=omvibhute322@gmail.com&fs=1&tf=cm">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="48" />
-  </a>
+  <img src="assets/header.svg" width="100%" alt="Hey! I'm Om Manish Vibhute. Computer Science undergraduate (AI & ML), Pune, India. Building around AI & ML." />
 </p>
 
-###
-
-<h4 align="left">Currently a Computer Science undergraduate (AI & ML) · Pune, India</h4>
-
-###
-
-<h4 align="left">Building around AI & ML.</h4>
-
-###
-
-<h6 align="center">Recognition</h6>
-
-###
-
-<p align="center">• Top 50 in Amazon ML Challenge 2026 nationwide.<br>• Regional Finalist at IIT Bombay's eYantra Innovation Challenge (eYIC 2025 - 26). <br>• Secured 2nd Place at PCU Ideathon 3.0 for ‘RaySense’ demonstrating innovation in precision agriculture 2026. <br>• Secured 2nd Place- at CodersinPune by HackWithPune, 2026 <br>• Secured 2nd Place at JSPM RSCOE Prakalp National Level Project Expo 2026. <br>• Secured 3rd Place at PCU BizNest’s BizQuest , understanding the core concern. <br>• College-Level Finalist at PCU Smart India Hackathon (Internal Round), 2025 and 2026.</p>
-
-###
-<div>
-  <img style="width:100%;" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient" />
-</div>
-
-###
-
-<h5 align="left">Hit the ground running with :</h5>
-
-###
-
-<h6 align="left">Languages , ML & CV , Backend , Technologies : </h6>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original-wordmark.svg" height="40" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="40" alt="scikit-learn logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="tensorflow logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="40" alt="opencv logo"  />
-  <br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-plain-wordmark.svg" height="51" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original-wordmark.svg" height="51" alt="flask logo"  />
-  <br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain-wordmark.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-plain.svg" height="40" alt="googlecloud logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain-wordmark.svg" height="40" alt="kubernetes logo"  />
-</div>
-
-###
-
-<h6 align="left">Tools</h6>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" height="40" alt="jupyter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original-wordmark.svg" height="40" alt="anaconda logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original-wordmark.svg" height="40" alt="kaggle logo"  />
-</div>
-
-
-###
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Om072005.Om072005&left_color=black&right_color=grey&left_text=visitors%20:)"  />
-</div>
-
-###
-<!--
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Om072005&show_icons=true&theme=radical" />
+  <a href="https://www.linkedin.com/in/om-manish-vibhute-616ab428b"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://mail.google.com/mail/u/0/?to=omvibhute322@gmail.com&fs=1&tf=cm"><img src="assets/btn-email.svg" height="40" alt="Email me" /></a>
 </p>
--->
-<div align = "center">
-<table width="100%">
-<tr>
-<td align="center" width="50%">
-<img width="100%" src="https://raw.githubusercontent.com/Om072005/Om072005/main/streak.svg" alt="GitHub Streak" />
-</td>
-</tr>
-</table>
-</div>
 
+<p align="center">
+  <img src="assets/recognition.svg" width="100%" alt="Recognition: Top 26th in Amazon ML Challenge 2026; Regional Finalist at IIT Bombay's eYantra Innovation Challenge 2025-26; 2nd Place at PCU Ideathon 3.0 for RaySense, 2026; 2nd Place at CodersinPune by HackWithPune, 2026; 2nd Place at JSPM RSCOE Prakalp National Level Project Expo, 2026; 3rd Place at PCU BizNest's BizQuest; College-Level Finalist at PCU Smart India Hackathon (Internal Round), 2025 and 2026" />
+</p>
 
+<p align="center">
+  <img src="assets/techstack.svg" width="100%" alt="Tech stack: Python, Java, pandas, NumPy, scikit-learn, TensorFlow, OpenCV, FastAPI, Flask, Git, GitHub, Docker, Google Cloud, Kubernetes, VS Code, Jupyter, Anaconda, Kaggle" />
+</p>
 
+<p align="center">
+  <img src="assets/stats.svg" width="49%" alt="GitHub stats: commits, pull requests, issues, stars and repositories" />
+  <img src="assets/languages.svg" width="49%" alt="Most used languages" />
+  <br />
+  <img src="assets/contributions.svg" width="99%" alt="Contribution graph with current and longest streak" />
+</p>
+
+<p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Om072005.Om072005&left_color=%232b2d31&right_color=%230e7490&left_text=visitors" alt="visitors" />
+</p>
